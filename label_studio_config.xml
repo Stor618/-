@@ -1,0 +1,10 @@
+<View>
+  <Image name="image" value="$image"/>
+  <RectangleLabels name="label" toName="image">
+    <Label value="Defect" background="#1e90ff"/>
+  </RectangleLabels>
+  <PolygonLabels name="polylabel" toName="image">
+    <Label value="Defect" background="#1e90ff"/>
+  </PolygonLabels>
+</View>
+
